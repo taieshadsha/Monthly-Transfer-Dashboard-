@@ -59,6 +59,8 @@ Descriptive analytics, historical trend analysis, and financial variance analysi
 
 ### Executive Overview
 
+![Executive Dashboard](executive-overview.webp)
+
 The executive dashboard provides:
 
 - Interactive fiscal year and month filters
@@ -68,6 +70,8 @@ The executive dashboard provides:
 - Monthly financial performance summaries
 
 ### Fund-Level Analysis
+
+![Resiliency Dashboard](resiliency-analysis.webp)
 
 Detailed reporting allows users to explore:
 
